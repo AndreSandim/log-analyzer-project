@@ -1,0 +1,7 @@
+2026-06-30 10:00:05 INFO: User admin logged in successfully from IP 192.168.1.50
+2026-06-30 10:01:22 WARNING: Failed password for user root from IP 203.0.113.5 port 49152
+2026-06-30 10:01:24 WARNING: Failed password for user root from IP 203.0.113.5 port 49156
+2026-06-30 10:01:26 WARNING: Failed password for user admin from IP 203.0.113.5 port 49160
+2026-06-30 10:01:28 WARNING: Failed password for user support from IP 203.0.113.5 port 49164
+2026-06-30 10:05:40 INFO: User guest logged in successfully from IP 192.168.1.60
+2026-06-30 10:10:12 WARNING: Failed password for user user1 from IP 198.51.100.12 port 52110
